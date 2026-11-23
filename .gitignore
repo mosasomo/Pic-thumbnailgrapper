@@ -1,0 +1,8 @@
+.venv/
+.tools/
+__pycache__/
+/build/
+/dist/
+/release/
+/pic.spec
+*.png
