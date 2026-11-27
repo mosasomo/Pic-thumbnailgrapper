@@ -9,8 +9,8 @@ Download and run `Pic-Thumbnailgrapper-Setup.exe` from the [latest release](http
 ## Use
 
 ```powershell
-pic https://youtu.be/2yAEUp9v6M
-pic https://youtu.be/2yAEUp9v6M, https://youtu.be/jNQXAC9IVRw
+pic https://youtu.be/-2yAEUp9v6M
+pic https://youtu.be/-2yAEUp9v6M, https://youtu.be/jNQXAC9IVRw
 ```
 
 Files are saved as `<video-id>.png` in the current folder. `pic` uses the largest size available from YouTube's thumbnail CDN. Quote URLs containing `&`.
