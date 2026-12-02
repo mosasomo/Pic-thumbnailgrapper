@@ -1,10 +1,10 @@
-# Pic Thumbnailgrapper
+# Pic-Thumbnailgrabber
 
 Download YouTube thumbnails as full-size PNGs from the Windows command line.
 
 ## Install
 
-Download and run `Pic-Thumbnailgrapper-Setup.exe` from the [latest release](https://github.com/mosasomo/Pic-thumbnailgrapper/releases/latest), then open a new terminal. The installer adds `pic` to your user PATH and bundles Python. It supports 64-bit Windows.
+Download and run `Pic-Thumbnailgrabber-Setup.exe` from the [latest release](https://github.com/mosasomo/Pic-Thumbnailgrabber/releases/latest), then open a new terminal. The installer adds `pic` to your user PATH and bundles Python. It supports 64-bit Windows.
 
 ## Use
 

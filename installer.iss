@@ -1,15 +1,15 @@
-#define AppName "Pic Thumbnailgrapper"
+#define AppName "Pic-Thumbnailgrabber"
 #define AppVersion "1.0.0"
-#define AppUrl "https://github.com/mosasomo/Pic-thumbnailgrapper"
+#define AppUrl "https://github.com/mosasomo/Pic-Thumbnailgrabber"
 
 [Setup]
-AppId=mosasomo.Pic-thumbnailgrapper
+AppId=mosasomo.Pic-Thumbnailgrabber
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher=mosasomo
 AppPublisherURL={#AppUrl}
 AppSupportURL={#AppUrl}/issues
-DefaultDirName={localappdata}\Programs\Pic-thumbnailgrapper
+DefaultDirName={localappdata}\Programs\Pic-Thumbnailgrabber
 DisableDirPage=yes
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
@@ -17,7 +17,7 @@ ArchitecturesAllowed=x64compatible
 ChangesEnvironment=yes
 UninstallDisplayIcon={app}\pic.exe
 OutputDir=release
-OutputBaseFilename=Pic-Thumbnailgrapper-Setup
+OutputBaseFilename=Pic-Thumbnailgrabber-Setup
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
@@ -29,7 +29,7 @@ Source: "build\notices\*.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 [Code]
 const
   EnvironmentKey = 'Environment';
-  InstallKey = 'Software\mosasomo\Pic-thumbnailgrapper';
+  InstallKey = 'Software\mosasomo\Pic-Thumbnailgrabber';
   PathMarker = 'AddedPath';
 
 function FindPathEntry(const Path, Directory: String; var EntryStart, EntryEnd: Integer): Boolean;
